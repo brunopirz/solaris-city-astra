@@ -1,0 +1,28 @@
+{
+  "name": "solaris-city",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview --open",
+    "test": "node --test tests/*.test.js",
+    "smoke": "node tests/browser.js",
+    "campaign": "node tests/campaign.js",
+    "campaign:alternate": "node tests/campaign.js --alternate",
+    "activities": "node tests/campaign.js --sides"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.19.3",
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1",
+    "vite": "^6.4.1",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}

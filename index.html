@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<link rel="icon" href="data:,"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#131223">
+<title>Solaris City • Maré Alta</title>
+<style>body{margin:0;background:#101126;color:ivory;font-family:sans-serif}#boot{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:18px;letter-spacing:.2em;background:radial-gradient(ellipse at bottom,#75394b,#121427 70%);z-index:100}#boot b{font:italic 900 6vw Arial;letter-spacing:-.06em}#boot progress{width:100%;accent-color:coral}</style>
+</head>
+<body>
+<div id="boot"><b>SOLARIS CITY</b><small>CARREGANDO OCEAN BEACH</small><progress></progress></div>
+<canvas id="view" tabindex="-1"></canvas>
+<main id="hud" hidden>
+<div id="goal"></div><div id="money"></div>
+<div id="radar"><canvas id="mini" width="400" height="400"></canvas><div id="place"></div></div>
+<div id="bars"></div><div id="weapon"></div><div id="speed"></div><div id="marker"></div>
+<div id="prompt"></div><div id="aim"></div><div id="hurt"></div>
+</main>
+<div id="menu"></div><div id="toast" role="status"></div>
+<script type="module" src="/src/main.js"></script>
+</body></html>
